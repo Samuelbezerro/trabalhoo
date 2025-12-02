@@ -1,0 +1,152 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+#Logo, #Menu, #Login{			
+    background-color: #C0C0C0;  
+    margin-top: 7px;
+    color: black;
+    height: 80px;
+    text-align:center;
+	padding-top: 10px;
+    font-size: small;
+    float: left;
+}
+
+     		
+    #Logo {
+        width:20%;
+        background-color: gray;
+        height: 100px;
+
+        float: left;
+            }
+
+    #Menu {
+         background-color: gray;
+        height: 100px;
+     	width:50%;
+        float: left;
+     		}
+ 
+    #Login {
+         background-color: gray;
+        height: 100px;
+        width:29.99%;
+        float: left;
+            }
+
+main {
+    clear: both;
+   }
+
+   #titulo, #img{
+     background-color:darkgray ;
+     width: 50%;
+     box-sizing: border-box;
+     border: 1px solid black;
+     float: left;
+     text-align: center;
+     font-size: 50px;
+     padding:100px;
+     
+ }
+ #clear{
+    clear: both;
+ }
+
+ #secoes{
+    border: 1px solid blue;
+     background-color:white;
+     padding: 30px 20px;
+     height: 80px;
+     width: 100%;
+
+ }
+
+ 
+    #um,#dois,#tres{
+
+     width:30% ;
+     background-color: black;
+     color: white;
+     float: left;
+     height: 80px;
+     padding: 30px;
+     gap: 20px;
+       margin:15px;
+     font-size: inherit;
+}
+#clear{
+    clear: both;
+}
+
+footer{
+    display: flex;
+    background-color: gray;
+    height: 101px;
+    gap: 15px;
+    width: 100vw;
+
+   
+
+}
+#item, #item1, #item4{
+    width: 30%;
+    height: 70px;
+    background-color: white;
+    text-align: center;
+    margin-top: 15px;
+    box-sizing: border-box;
+    padding-top: 30px;
+    font-size: small;
+   
+}
+#item1{
+    margin-left: 15px;
+}
+#item4{
+    margin-right: 15px;
+}
+    		
+     		
+
+
+
+        
+
+     		
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
